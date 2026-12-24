@@ -1,10 +1,12 @@
 import './App.css'
+import ProductList from './ProductList'
 
 function App() {
   
   return (
     <>
-      <h2> Products App</h2>
+      <h1>Products Application</h1>
+      <ProductList />
     </>
   )
 }
